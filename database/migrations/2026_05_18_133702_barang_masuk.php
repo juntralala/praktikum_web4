@@ -11,7 +11,7 @@ return new class extends Migration
         Schema::create('barang_masuk', function (Blueprint $table) {
             $table->id();
             $table->date('tanggal');
-            $table->string('sumber_data');
+            $table->string('sumber_dana');
             $table->foreignId('pemasok_id')->references('id')->on('pemasok');
             $table->foreignId('karyawan_id')->references('id')->on('karyawan');
         });

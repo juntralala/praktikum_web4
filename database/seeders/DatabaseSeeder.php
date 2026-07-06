@@ -13,5 +13,8 @@ class DatabaseSeeder extends Seeder
     {
         $this->call(RuangSeeder::class);
         $this->call(KaryawanSeeder::class);
+        $this->call(PemasokSeeder::class);
+        $this->call(BarangSeeder::class);
+        $this->call(BarangMasukSeeder::class);
     }
 }

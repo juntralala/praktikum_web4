@@ -10,4 +10,10 @@ use Illuminate\Database\Eloquent\Model;
 #[Table('karyawan')]
 #[Fillable('nama_karyawan', 'nomor_hp', 'alamat')]
 #[WithoutTimestamps()]
-class Karyawan extends Model {}
+class Karyawan extends Model
+{
+    public function barangMasuk()
+    {
+        return $this->hasMany(BarangMasuk::class);
+    }
+}

@@ -8,6 +8,14 @@ use Illuminate\Database\Eloquent\Attributes\WithoutTimestamps;
 use Illuminate\Database\Eloquent\Model;
 
 #[Table('barang')]
-#[Fillable('nama_barang', 'merk', 'tipe', 'satuan')]
+#[Fillable('nama_barang', 'merk', 'tipe', 'satuan_id')]
 #[WithoutTimestamps()]
-class Barang extends Model {}
+class Barang extends Model
+{
+    protected $with = ['satuan'];
+
+    public function satuan()
+    {
+        return $this->belongsTo(Satuan::class);
+    }
+}

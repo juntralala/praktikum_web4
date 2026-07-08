@@ -7,18 +7,21 @@
                 class="fas fa-tachometer-alt me-2"></i>Dashboard</a>
         <a href="{{ route('sample') }}"
             class="list-group-item list-group-item-action bg-transparent second-text fw-bold"><i
-                class="fas fa-building me-2"></i>Bagian</a>
+                class="fas fa-users me-2"></i>Bagian</a>
         <a href="{{ route('ruang.index') }}" class="list-group-item list-group-item-action bg-transparent second-text fw-bold"><i
                 class="fas fa-building me-2"></i>Ruang</a>
         <a href="{{ route('karyawan.index') }}" class="list-group-item list-group-item-action bg-transparent second-text fw-bold"><i
-                class="fas fa-users me-2"></i>Karyawan</a>
+                class="fas fa-address-book me-2"></i>Karyawan</a>
         <a href="{{ route('pemasok.index') }}" class="list-group-item list-group-item-action bg-transparent second-text fw-bold"><i
-                class="fas fa-users me-2"></i>Pemasok</a>
+                class="fas fa-truck me-2"></i>Pemasok</a>
         <a href="{{ route('barang.index') }}" class="list-group-item list-group-item-action bg-transparent second-text fw-bold"><i
-                class="fas fa-users me-2"></i>Barang</a>
-        <a href="#" class="list-group-item list-group-item-action bg-transparent second-text fw-bold"><i
-                class="fas fa-money-bill me-2"></i>Penggajian</a>
+                class="fas fa-list me-2"></i>Barang</a>
+        <a href="{{ route('barang-masuk.index') }}" class="list-group-item list-group-item-action bg-transparent second-text fw-bold"><i
+                class="fas fa-arrow-right me-2"></i>Barang Masuk</a>
+        <a href="{{ route('satuan.index') }}" class="list-group-item list-group-item-action bg-transparent second-text fw-bold"><i
+                class="fas fa-box me-2"></i>Satuan</a>
         <a href="#" class="list-group-item list-group-item-action bg-transparent text-danger fw-bold"><i
                 class="fas fa-power-off me-2"></i>Logout</a>
+                <i class="fa-solid fa-right-to-bracket"></i>
     </div>
 </div>

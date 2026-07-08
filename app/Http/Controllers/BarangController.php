@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\Barang;
+use App\Models\Satuan;
 use Illuminate\Http\Request;
 
 class BarangController extends Controller
@@ -21,6 +22,7 @@ class BarangController extends Controller
     {
         return view('barang.create', [
             'title' => 'Barang',
+            'satuanCollection' => Satuan::get()
         ]);
     }
 
@@ -30,7 +32,7 @@ class BarangController extends Controller
             'nama_barang' => 'required|min:3|max:255',
             'merk' => 'required|min:3|max:255',
             'tipe' => 'required|min:3|max:255',
-            'satuan' => 'required|min:3|max:255',
+            'satuan_id' => 'required|exists:satuan,id',
         ]);
         Barang::create($validated);
 
@@ -42,6 +44,7 @@ class BarangController extends Controller
         return view('barang.edit', [
             'title' => 'Barang',
             'barang' => $barang,
+            'satuanCollection' => Satuan::get()
         ]);
     }
 
@@ -51,7 +54,7 @@ class BarangController extends Controller
             'nama_barang' => 'required|min:3|max:255',
             'merk' => 'required|min:3|max:255',
             'tipe' => 'required|min:3|max:255',
-            'satuan' => 'required|min:3|max:255',
+            'satuan_id' => 'required|exists:satuan,id',
         ]);
         $barang->update($validated);
 

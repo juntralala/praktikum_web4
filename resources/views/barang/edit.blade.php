@@ -42,10 +42,17 @@
                 @enderror
             </div>
             <div class="mb-3">
-                <label for="satuan">Satuan</label>
-                <input type="text" class="form-control @error('satuan') is-invalid @enderror" name="satuan" id="satuan"
-                    value="{{ old('satuan') ?? $barang->satuan}}" required>
-                @error('satuan')
+                <label for="satuan_id">Satuan</label>
+                <select type="text" class="form-control @error('satuan_id') is-invalid @enderror" name="satuan_id"
+                    id="satuan_id" required>
+                    <option>Pilih Satuan</option>
+                    @foreach ($satuanCollection as $satuan)
+                        <option value="{{ $satuan->id }}" @selected(old('satuan_id') == $satuan->id || $barang->satuan->id == $satuan->id)>{{ $satuan->nama_satuan }}
+                        </option>
+                    @endforeach
+                </select>
+
+                @error('satuan_id')
                     <p class="text-danger">{{ $message }}</p>
                 @enderror
             </div>

@@ -22,7 +22,9 @@
                 <thead>
                     <tr>
                         <th scope="col" width="50">#</th>
-                        <th scope="col">Karyawan</th>
+                        <th scope="col">Nama Karyawan</th>
+                        <th scope="col">Nomor HP</th>
+                        <th scope="col">Alamat</th>
                         <td style="width:200px">Aksi</td>
                     </tr>
                 </thead>

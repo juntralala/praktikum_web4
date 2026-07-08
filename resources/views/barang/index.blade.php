@@ -23,6 +23,9 @@
                     <tr>
                         <th scope="col" width="50">#</th>
                         <th scope="col">Barang</th>
+                        <th scope="col">Merk</th>
+                        <th scope="col">Tipe</th>
+                        <th scope="col">Satuan</th>
                         <td style="width:200px">Aksi</td>
                     </tr>
                 </thead>
@@ -33,7 +36,7 @@
                             <td>{{ $barang['nama_barang'] }}</td>
                             <td>{{ $barang['merk'] }}</td>
                             <td>{{ $barang['tipe'] }}</td>
-                            <td>{{ $barang['satuan'] }}</td>
+                            <td>{{ $barang['satuan']['nama_satuan'] }}</td>
                             <td>@include('barang.action')</td>
                         </tr>
                     @endforeach

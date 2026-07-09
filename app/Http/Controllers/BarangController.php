@@ -22,7 +22,7 @@ class BarangController extends Controller
     {
         return view('barang.create', [
             'title' => 'Barang',
-            'satuanCollection' => Satuan::get()
+            'satuanCollection' => Satuan::get(),
         ]);
     }
 
@@ -44,7 +44,7 @@ class BarangController extends Controller
         return view('barang.edit', [
             'title' => 'Barang',
             'barang' => $barang,
-            'satuanCollection' => Satuan::get()
+            'satuanCollection' => Satuan::get(),
         ]);
     }
 

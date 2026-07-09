@@ -12,7 +12,8 @@ use Illuminate\Database\Eloquent\Model;
 #[WithoutTimestamps()]
 class Satuan extends Model
 {
-    public function barang() {
+    public function barang()
+    {
         return $this->hasMany(Barang::class);
     }
 }

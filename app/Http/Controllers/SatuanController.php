@@ -27,7 +27,7 @@ class SatuanController extends Controller
     public function store(Request $request)
     {
         $validated = $request->validate([
-            'nama_satuan' => 'required|min:3|max:255|unique:satuan'
+            'nama_satuan' => 'required|min:3|max:255|unique:satuan',
         ]);
         Satuan::create($validated);
 
@@ -45,7 +45,7 @@ class SatuanController extends Controller
     public function update(Request $request, Satuan $satuan)
     {
         $validated = $request->validate([
-            'nama_satuan' => 'required|min:3|max:255|unique:satuan,nama_satuan,' . $satuan->id,
+            'nama_satuan' => 'required|min:3|max:255|unique:satuan,nama_satuan,'.$satuan->id,
         ]);
         $satuan->update($validated);
 
